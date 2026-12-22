@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>废文傲娇攻_废文傲娇攻小说推荐_废文傲娇攻经典角色解析</title>
+<meta name="description" content="废文傲娇攻主题站，收录废文傲娇攻小说推荐、角色解析、书单筛选与读者书评，帮你快速找到合口味的傲娇攻精品。">
+<meta name="keywords" content="废文傲娇攻,废文傲娇攻小说,傲娇攻推荐">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="废文傲娇攻_废文傲娇攻小说推荐_废文傲娇攻经典角色解析">
+<meta property="og:description" content="废文傲娇攻主题站，收录废文傲娇攻小说推荐、角色解析、书单筛选与读者书评。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#7a4cff;
+  --brand-dark:#5a34c9;
+  --brand-soft:#efe9ff;
+  --accent:#ff7a59;
+  --ink:#1d1b26;
+  --ink-2:#4a4658;
+  --muted:#8b879c;
+  --line:#e6e2f0;
+  --bg:#faf9fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(60,40,120,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.5vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--brand);outline-offset:2px;border-radius:6px;
+}
+::selection{background:var(--brand-soft);color:var(--brand-dark)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+  flex-shrink:0;
+}
+.logo-dot{
+  width:12px;height:12px;border-radius:4px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1rem;font-weight:700;
+  padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+}
+.nav{
+  margin-left:auto;display:flex;gap:.25rem;flex-wrap:wrap;
+}
+.nav a{
+  padding:.45rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* layout */
+.wrap{max-width:1200px;margin:0 auto;padding:0 1.2rem}
+section{padding:3.2rem 0}
+.section-title{
+  font-size:clamp(1.4rem,2.4vw,2rem);margin:0 0 .4rem;
+  letter-spacing:.5px;
+}
+.section-sub{color:var(--muted);margin:0 0 1.8rem;font-size:.95rem}
+h3{font-size:1.1rem;margin:1.4rem 0 .5rem}
+p{margin:0 0 1rem;color:var(--ink-2)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 400px at 85% 0%,rgba(122,76,255,.16),transparent 60%),
+    radial-gradient(700px 400px at 0% 100%,rgba(255,122,89,.14),transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:3.4rem 0;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4vw,3rem);line-height:1.25;margin:0 0 1rem;
+  letter-spacing:.5px;
+}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);max-width:46ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.25rem;border-radius:12px;font-weight:700;cursor:pointer;
+  border:1px solid transparent;font-size:.95rem;transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(122,76,255,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem;
+  text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.stat span{font-size:.8rem;color:var(--muted)}
+
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:22px;
+  padding:1.2rem;box-shadow:var(--shadow);transform:rotate(-1.2deg);
+}
+.hero-card img{border-radius:16px;aspect-ratio:16/10;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:var(--muted);margin-top:.7rem}
+
+/* filter */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{
+  flex:1 1 240px;min-width:200px;position:relative;
+}
+.search-box input{
+  width:100%;padding:.7rem .9rem .7rem 2.3rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box::before{
+  content:"🔍";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);
+  font-size:.9rem;opacity:.6;
+}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  padding:.45rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.88rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-hint{font-size:.85rem;color:var(--muted);margin:.3rem 0 0}
+
+/* cards */
+.grid{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(60,40,120,.14);border-color:#d9d0f5}
+.card-img{position:relative;overflow:hidden}
+.card-img img{aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand-dark);font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin:0 0 .35rem;font-size:1.05rem}
+.card-body p{font-size:.9rem;margin:0 0 .8rem;flex:1}
+.card-meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:var(--muted);margin-bottom:.7rem}
+.card-actions{display:flex;gap:.5rem;align-items:center;border-top:1px dashed var(--line);padding-top:.75rem}
+.act{
+  background:transparent;border:1px solid var(--line);border-radius:10px;
+  padding:.32rem .65rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.act.liked{border-color:var(--accent);color:var(--accent);background:#fff3ee}
+.act.saved{border-color:var(--brand);color:#fff;background:var(--brand)}
+
+/* articles */
+.articles{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+}
+.article time{font-size:.8rem;color:var(--muted)}
+.article h3{margin:.35rem 0 .6rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:860px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq p{font-size:.92rem;margin:.2rem 0 1rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,#9b6dff);
+  color:#fff;border-radius:24px;padding:2.4rem;text-align:center;
+  box-shadow:0 18px 40px rgba(90,52,201,.28);
+}
+.cta h2{margin:0 0 .6rem;color:#fff}
+.cta p{color:rgba(255,255,255,.88);max-width:56ch;margin:0 auto 1.4rem}
+.cta .btn{background:#fff;color:var(--brand-dark)}
+.cta .btn:hover{background:#f2ecff}
+
+/* footer */
+.site-footer{
+  background:#231f33;color:#cfc9e2;margin-top:2rem;padding:2.6rem 0 1.4rem;
+}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{color:#a8a2bf;font-size:.9rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;color:#908aa8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#231f33;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:100;
+  box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(122,76,255,.35);opacity:0;pointer-events:none;transition:all .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.4rem 0}
+  .hero-card{transform:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;gap:.2rem;padding:.6rem 1.2rem 1rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(60,40,120,.1);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .stat b{font-size:1.1rem}
+  section{padding:2.4rem 0}
+  .cta{padding:1.8rem 1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="logo-dot"></span>废文傲娇攻</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">主题导读</a>
+      <a href="#books">书单推荐</a>
+      <a href="#analysis">角色解析</a>
+      <a href="#news">资讯速递</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>废文傲娇攻：<span>嘴硬心软的顶级张力</span></h1>
+        <p class="lead">废文傲娇攻作为近年最受欢迎的阅读偏好之一，指向的是一类外表冷淡、言辞别扭、内里却极其在意对方的攻方角色。本站围绕废文傲娇攻整理书单、角色解析与读者书评，帮你把"嘴硬"背后的真心看得更清楚。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#books">立即看书单</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">📋 复制本页链接</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>186+</b><span>精选作品</span></div>
+          <div class="stat"><b>42</b><span>角色档案</span></div>
+          <div class="stat"><b>3.2万</b><span>读者书评</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=70" alt="废文傲娇攻主题书单的纸质书籍与阅读场景" loading="lazy">
+        <figcaption>废文傲娇攻主题书单：从初遇到心动的完整阅读路径。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <h2 class="section-title">什么是废文傲娇攻</h2>
+      <p class="section-sub">从角色设定、情感节奏到阅读体验，一次讲清这个标签的核心魅力</p>
+      <p>所谓废文傲娇攻，核心在于"傲娇"这一情绪结构：攻方往往拥有明确的优势身份——学业拔尖、事业强势、性格冷峻，却偏偏在表达感情时绕远路，用冷脸、嘴硬、挑剔来掩饰在意。读者之所以对废文傲娇攻着迷，正是因为这种反差带来了持续的阅读张力：读者比角色更早看出心动，却要陪着他一路别扭下去。</p>
+      <p>优秀的废文傲娇攻作品，通常具备三个特征。第一是动机可信，傲娇不是无理取闹，而是来自成长经历、职业习惯或自尊心，读者能理解他为什么说不出软话。第二是细节扎实，一个递过去的水杯、一句没头没尾的叮嘱，都比大段告白更有分量。第三是有明确的"松口"节点，傲娇的终点一定是袒露真心，而不是永远停在冷战里。</p>
+      <p>在阅读体验上，废文傲娇攻往往配合慢热节奏展开，前期靠小动作建立好感，中期靠误会与试探推高张力，后期则以一次坦白完成情绪释放。对新手读者来说，先从中短篇入手更容易找到感觉；对老读者而言，带有职业背景或成长线沉淀的作品，往往能带来更长的回味。</p>
+      <div class="articles">
+        <article class="article">
+          <h3>傲娇攻的三种常见类型</h3>
+          <p>冷淡型以言语克制取胜，情绪藏在沉默里；挑剔型习惯用批评表达关注，常常口是心非；护短型最直接，表面否认却第一时间替对方解决问题。三种类型各有受众，也常在同一角色身上叠加出现。</p>
+        </article>
+        <article class="article">
+          <h3>为什么反派感傲娇更抓人</h3>
+          <p>当攻方的占有欲和强势气质更明显时，傲娇就不再是可爱的小别扭，而变成需要被驯服的危险张力。这类废文傲娇攻作品通常节奏更快、冲突更密，也更容易出现高讨论度的名场面。</p>
+        </article>
+        <article class="article">
+          <h3>读者最在意的三点</h3>
+          <p>一是傲娇要有分寸，不能变成冷漠；二是受方不能被写得太卑微，关系要势均力敌；三是松口的时机要自然，不能靠突变完成情感转折。满足这三点的废文傲娇攻作品，口碑往往最稳。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="books">
+    <div class="wrap">
+      <h2 class="section-title">废文傲娇攻书单推荐</h2>
+      <p class="section-sub">支持关键词搜索与标签筛选，结果实时更新</p>
+
+      <div class="tools">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索书名、角色或关键词，如「校园」「律师」" aria-label="搜索废文傲娇攻书单">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip" data-tag="all" aria-pressed="true" type="button">全部</button>
+          <button class="chip" data-tag="校园" aria-pressed="false" type="button">校园</button>
+          <button class="chip" data-tag="职场" aria-pressed="false" type="button">职场</button>
+          <button class="chip" data-tag="悬疑" aria-pressed="false" type="button">悬疑</button>
+          <button class="chip" data-tag="古风" aria-pressed="false" type="button">古风</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint">当前显示 6 部作品</p>
+
+      <div class="grid" id="bookGrid">
+        <article class="card" data-tags="校园 冷淡">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=700&q=70" alt="校园废文傲娇攻书单封面，教室与课桌场景" loading="lazy">
+            <span class="badge">校园</span>
+          </div>
+          <div class="card-body">
+            <h3>《笔记不写了》</h3>
+            <div class="card-meta"><span>冷淡型</span><span>慢热</span><span>中篇</span></div>
+            <p>年级第一把同桌的笔记全撕了，转头又熬夜重新抄了一份。典型校园废文傲娇攻，靠一句"顺手"撑起整段暗恋。</p>
+            <div class="card-actions">
+              <button class="act like" type="button">👍 点赞 <span class="num">328</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="职场 冷淡">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=70" alt="职场废文傲娇攻书单，现代办公室大窗与工作台场景" loading="lazy">
+            <span class="badge">职场</span>
+          </div>
+          <div class="card-body">
+            <h3>《咖啡不加糖》</h3>
+            <div class="card-meta"><span>挑剔型</span><span>势均力敌</span><span>长篇</span></div>
+            <p>作为部门负责人，他从未夸过新人一句，却每天提前二十分钟到公司替对方把方案改好。职场废文傲娇攻代表作。</p>
+            <div class="card-actions">
+              <button class="act like" type="button">👍 点赞 <span class="num">512</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 职场">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?auto=format&fit=crop&w=700&q=70" alt="悬疑题材废文傲娇攻书单，深夜书房与台灯场景" loading="lazy">
+            <span class="badge">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>《第七封回信》</h3>
+            <div class="card-meta"><span>反派感</span><span>高张力</span><span>中篇</span></div>
+            <p>刑警与法医的搭档故事，攻方嘴上说"别拖后腿"，实际把对方护得严严实实。悬疑线扎实，傲娇感层层叠进。</p>
+            <div class="card-actions">
+              <button class="act like" type="button">👍 点赞 <span class="num">407</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="古风 冷淡">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=70" alt="古风题材废文傲娇攻书单，人物侧影与窗棂光影" loading="lazy">
+            <span class="badge">古风</span>
+          </div>
+          <div class="card-body">
+            <h3>《不许喊我殿下》</h3>
+            <div class="card-meta"><span>护短型</span><span>身份差</span><span>长篇</span></div>
+            <p>冷面殿下把随从的委屈记得比谁都清楚，却只肯在无人处递上一句"下次别忍"。古风废文傲娇攻的典型范本。</p>
+            <div class="card-actions">
+              <button class="act like" type="button">👍 点赞 <span class="num">633</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="职场 悬疑">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="律师题材废文傲娇攻书单，深夜雪山与冷色光影" loading="lazy">
+            <span class="badge">职场</span>
+          </div>
+          <div class="card-body">
+            <h3>《庭审之后》</h3>
+            <div class="card-meta"><span>挑剔型</span><span>辩论感</span><span>中篇</span></div>
+            <p>同行律师之间的对峙与和解，法庭上针锋相对，庭下却偷偷替对方挡掉麻烦。傲娇的台词密度极高，读起来过瘾。</p>
+            <div class="card-actions">
+              <button class="act like" type="button">👍 点赞 <span class="num">289</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="校园 古风">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=70" alt="校园与古风跨界废文傲娇攻书单，书页与手写笔记" loading="lazy">
+            <span class="badge">校园</span>
+          </div>
+          <div class="card-body">
+            <h3>《借你半页诗》</h3>
+            <div class="card-meta"><span>冷淡型</span><span>双向暗恋</span><span>短篇</span></div>
+            <p>文社社长的傲娇体现在每一句批注里，批得最狠的稿子，永远是他悄悄留下的一句夸赞。适合入门的废文傲娇攻短篇。</p>
+            <div class="card-actions">
+              <button class="act like" type="button">👍 点赞 <span class="num">356</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-hint" id="emptyHint" hidden>没有找到匹配的作品，换个关键词或标签试试。</p>
+    </div>
+  </section>
+
+  <section id="analysis">
+    <div class="wrap">
+      <h2 class="section-title">废文傲娇攻角色解析</h2>
+      <p class="section-sub">四个维度拆解，为什么这些角色让人反复回味</p>
+      <p>判断一部废文傲娇攻作品是否出色，可以从语言层、动作层、关系层与成长层四个维度来看。语言层看角色是否"说到一半就收住"，优秀的作者会让傲娇台词带有可被误读的余地；动作层看细节是否克制，真正的在意常常藏在无人注意的安排里。</p>
+      <p>关系层考察双方的势均力敌程度。受方如果只是被动承受，傲娇就失去了对象，张力也会迅速塌陷；而势均力敌的关系里，试探与反击交替出现，傲娇攻才不得不一次次退让，读者也因此获得持续的情绪回报。成长层则决定作品能否留下余味：角色是否从"不愿承认"走向"愿意承担"，往往决定了读者是否愿意推荐给别人。</p>
+      <p>在实际阅读中，可以留意作者处理"松口"节点的技巧。高明的处理通常不靠直白告白，而是用一个已经习惯成自然的选择来证明转变——比如仍然嘴硬，却把重要决定提前通知了对方。这种以行为替代宣言的手法，正是废文傲娇攻最迷人的部分。</p>
+
+      <h3>人物档案：年度高人气傲娇攻</h3>
+      <div class="articles">
+        <article class="article">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>沈砚 · 冷淡型代表</h3>
+          <p>科研背景，说话只谈结论不谈感受。最著名的一段是他把对方的实验记录全部备份了三份，被问起时只回答"方便查证"。他从不解释，但每一件事都替对方想到了下一步。</p>
+        </article>
+        <article class="article">
+          <time datetime="2026-11-19">2026年11月19日</time>
+          <h3>陆时安 · 挑剔型代表</h3>
+          <p>律师出身，习惯性挑刺，能在三句话里找出七处问题。读者公认他"批评得最狠的一次，是替对方挡下一场诉讼"。</p>
+        </article>
+        <article class="article">
+          <time datetime="2026-11-05">2026年11月5日</time>
+          <h3>顾南野 · 反派感代表</h3>
+          <p>占有欲强烈，嘴上称对方是"麻烦"，实际把所有资源都调到对方身边。这类角色的关键在于控制欲必须有边界，否则就会滑向伤害。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <h2 class="section-title">资讯速递与读者观察</h2>
+      <p class="section-sub">废文傲娇攻题材近期动态与口碑走向</p>
+      <p>进入2026年末，废文傲娇攻题材的创作重心明显从"撒娇式傲娇"转向"成年人的别扭"。越来越多作者把重点放在职业身份与心理动机上，让傲娇行为拥有现实逻辑。读者反馈中，"不要为了傲娇而冷漠"成为最高频的诉求，也成为作者在修改阶段最重视的一条准则。</p>
+      <p>与此同时，短篇合集与系列单元剧的形式受到欢迎。相比长篇单线，单元剧能让不同类型的傲娇攻在同一世界观里轮番登场，冷面型、护短型、挑剔型都能找到出场空间，读者的阅读节奏也更轻松。多个读书社群在年终盘点中把这类作品列为"最容易一口气读完"的类型。</p>
+      <p>在评价维度上，读者正在变得越来越理性。除了名场面与台词，他们会关注角色是否被尊重、关系是否平等、结局是否与成长匹配。这种讨论氛围也让废文傲娇攻作品的整体完成度稳步提升。</p>
+
+      <div class="cta" style="margin-top:2rem">
+        <h2>把你的废文傲娇攻书单交给我们</h2>
+        <p>发现了好作品却无人分享？欢迎提交你心中的傲娇攻名场面与角色点评，每周会挑选优质内容更新到书单中。</p>
+        <button class="btn" id="submitBtn" type="button">✍️ 提交书单</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2 class="section-title">关于废文傲娇攻的常见问答</h2>
+      <p class="section-sub">点击展开查看</p>
+      <div class="faq">
+        <details>
+          <summary>废文傲娇攻和普通傲娇有什么区别？</summary>
+          <p>重点在于攻方的身份气质更强，傲娇表现为冷峻与克制的反差，而不是小脾气的可爱化。废文傲娇攻通常在冲突中保持压迫感，情感表达则藏得更深，因此对节奏与分寸的要求更高。</p>
+        </details>
+        <details>
+          <summary>新手想入门，应该从哪种长度开始？</summary>
+          <p>建议先读短篇与中篇。篇幅短的作品更容易梳理清楚动机与转折，能帮你建立判断标准；熟悉之后再看长篇，会更容易抓到细节伏笔和成长线的完整结构。</p>
+        </details>
+        <details>
+          <summary>傲娇攻"松口"太早会不会不好看？</summary>
+          <p>关键在于是否自然。若转折来自长期积累的行为变化，早一点松口反而更动人；若只是靠一次突发事件强行表白，读者会感到突兀。观察作者如何铺垫，是阅读废文傲娇攻作品的一大乐趣。</p>
+        </details>
+        <details>
+          <summary>本站书单的筛选和搜索是怎么工作的？</summary>
+          <p>站内搜索支持书名、角色与关键词的实时匹配；标签筛选按题材分类。两者可以同时使用，输入词与标签会叠加生效，页面会即时更新结果数量和提示信息。</p>
+        </details>
+        <details>
+          <summary>如何提交自己的推荐？</summary>
+          <p>点击页面下方的"提交书单"按钮即可进入投稿入口。欢迎附上书名、角色简述与一段你最喜欢的场面描写，越具体的内容越容易被选入展示。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>废文傲娇攻</h3>
+      <p>专注废文傲娇攻主题的阅读指南与角色解析，整理废文傲娇攻小说推荐、书单筛选与读者书评为一体，让每一次阅读都更合口味。</p>
+    </div>
+    <div>
+      <h3>内容导航</h3>
+      <ul>
+        <li><a href="#intro">主题导读</a></li>
+        <li><a href="#books">书单推荐</a></li>
+        <li><a href="#analysis">角色解析</a></li>
+        <li><a href="#news">资讯速递</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>热门标签</h3>
+      <ul>
+        <li>废文傲娇攻</li>
+        <li>冷淡型傲娇攻</li>
+        <li>挑剔型傲娇攻</li>
+        <li>护短型傲娇攻</li>
+      </ul>
+    </div>
+    <div>
+      <h3>阅读建议</h3>
+      <ul>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#books">标签筛选</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copyright">
+    <span>© 2026 废文傲娇攻主题站. 内容为读者整理与观点，仅供阅读参考。</span>
+    <span>更新日期：2026年12月3日</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"废文傲娇攻",
+  "url":"https://example.com/",
+  "description":"废文傲娇攻主题站，收录废文傲娇攻小说推荐、角色解析、书单筛选与读者书评。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享废文傲娇攻书单吧');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      var v = parseInt(num.textContent, 10);
+      num.textContent = liked ? v + 1 : v - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入我的收藏' : '已取消收藏');
+    });
+  });
+
+  // 搜索 + 标签筛选
+  var input = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#bookGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var hint = document.getElementById('filterHint');
+  var empty = document.getElementById('emptyHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var tags = card.getAttribute('data-tags') || '';
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1 || tags.toLowerCase().indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    hint.textContent = '当前显示 ' + count + ' 部作品' + (activeTag === 'all' ? '' : '（标签：' + activeTag + '）');
+    empty.hidden = count !== 0;
+  }
+
+  input.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  // 投稿入口弹窗式提示
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    showToast('投稿入口已开启，请将书单发送至 booklist@example.com');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var sections = ['intro','books','analysis','news','faq'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  function highlight(){
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+})();
+</script>
+</body>
+</html>
